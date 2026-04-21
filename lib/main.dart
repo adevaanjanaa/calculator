@@ -1,4 +1,4 @@
-import 'package:calculator/calc.dart';
+import 'package:calculator/splash.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -10,6 +10,6 @@ class Myapp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(debugShowCheckedModeBanner: false, home: Calculator());
+    return MaterialApp(debugShowCheckedModeBanner: false, home: Splash());
   }
 }
